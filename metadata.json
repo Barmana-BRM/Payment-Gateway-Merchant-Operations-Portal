@@ -1,0 +1,6 @@
+{
+  "name": "Payment Gateway Portal",
+  "description": "A high-fidelity full-stack Payment Gateway and Merchant Portal featuring developer API integration, transaction analytics, settlement systems, support ticketing, audit logging, and AI-assisted fraud detection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
